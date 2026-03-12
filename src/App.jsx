@@ -7,7 +7,7 @@ export default function Portfolio() {
       titulo: 'Savoir Psi | Sistema de Gestão',
       descricao: 'Plataforma SaaS completa para clínicas de psicologia. Inclui agendamento dinâmico em blocos de 50 minutos, gestão de turnos e painel administrativo com controle de acesso (RLS) para múltiplos profissionais.',
       stack: ['React', 'Tailwind', 'Supabase', 'PostgreSQL'],
-      imagem: '/public/savoirpsi.png', // Troque pelo seu print do Savoir Psi
+      imagem: '/savoirpsi.png', // Troque pelo seu print do Savoir Psi
       linkLive: 'https://savoir-psi.vercel.app',
       linkGithub: 'https://github.com/arturcatapano/Savoir-Psi'
     },
@@ -16,7 +16,7 @@ export default function Portfolio() {
       titulo: 'Explorador de Países',
       descricao: 'Aplicação interativa para exploração de dados geográficos e demográficos. Consumo de APIs RESTful para exibir informações detalhadas sobre diversos países em tempo real.',
       stack: ['JavaScript', 'HTML5', 'CSS3', 'APIs'],
-      imagem: '/public/exploradorpaises.png', // Troque pelo seu print do Explorador
+      imagem: '/exploradorpaises.png', // Troque pelo seu print do Explorador
       linkLive: 'https://explorador-de-paises-pink.vercel.app/', 
       linkGithub: 'https://github.com/arturcatapano/Explorador-de-paises'
     },
@@ -25,7 +25,7 @@ export default function Portfolio() {
       titulo: 'Conversores Universais',
       descricao: 'Ferramenta utilitária de alta precisão para conversão de temperaturas e moedas. Foco em experiência do usuário (UX) e cálculo de dados no client-side.',
       stack: ['JavaScript', 'Lógica de Programação', 'DOM'],
-      imagem: '/public/conversoresuniversais.png', // Troque pelo seu print do Conversor
+      imagem: '/conversoresuniversais.png', // Troque pelo seu print do Conversor
       linkLive: 'https://conversores-universais.vercel.app/',
       linkGithub: 'https://github.com/arturcatapano/conversores-universais'
     }
